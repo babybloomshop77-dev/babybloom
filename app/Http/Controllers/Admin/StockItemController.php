@@ -17,7 +17,7 @@ class StockItemController extends Controller
 
     public function index(Request $request)
     {
-        $status = $request->input('status', 'available');
+        $status = $request->input('status') ?: 'in_stock';
 
         $query = StockItem::query()
             ->with('product:id,name,gender', 'product.images')

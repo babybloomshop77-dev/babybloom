@@ -42,9 +42,8 @@ watch(
             class="fixed inset-y-0 left-0 z-40 flex w-60 flex-col border-r border-gray-200 bg-white transition-transform lg:translate-x-0"
             :class="mobileOpen ? 'translate-x-0' : '-translate-x-full'"
         >
-            <Link :href="route('dashboard')" class="flex h-16 items-center gap-2 px-5">
-                <span class="text-2xl">🌸</span>
-                <span class="text-lg font-bold text-gray-900">Baby<span class="text-pink-500">Bloom</span></span>
+            <Link :href="route('dashboard')" class="flex shrink-0 items-center justify-center px-5 py-3" @click="mobileOpen = false">
+                <img src="/branding/babybloom-logo.webp" alt="BabyBloom" width="294" height="360" class="h-28 w-auto" />
             </Link>
 
             <nav class="flex-1 space-y-0.5 px-3 py-2">
@@ -87,7 +86,10 @@ watch(
                     <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
                 </svg>
             </button>
-            <span class="font-bold">Baby<span class="text-pink-500">Bloom</span></span>
+            <Link :href="route('dashboard')" class="flex h-full items-center gap-2">
+                <img src="/branding/babybloom-mark.webp" alt="" width="108" height="108" class="h-9 w-9" />
+                <span class="font-bold">Baby<span class="text-pink-500">Bloom</span></span>
+            </Link>
         </div>
 
         <main class="pb-24 lg:pb-0 lg:pl-60">
